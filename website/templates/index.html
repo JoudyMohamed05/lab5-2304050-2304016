@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="cards">
+    <a class="card" href="{{ url_for('above_average') }}"><h2>Above the average</h2><p>Books that cost more than the average price</p></a>
+    <a class="card" href="{{ url_for('never_borrowed') }}"><h2>Never borrowed</h2><p>Books and members with no loan (NOT EXISTS)</p></a>
+    <a class="card" href="{{ url_for('best_of_category') }}"><h2>Best of the category</h2><p>Most expensive book and above-average books per category</p></a>
+    <a class="card" href="{{ url_for('active_members') }}"><h2>Active members</h2><p>Loans per member and authors that were borrowed</p></a>
+    <a class="card" href="{{ url_for('reviews') }}"><h2>Reviews</h2><p>Ratings, labels and the best rated books</p></a>
+    <a class="card" href="{{ url_for('countries_people') }}"><h2>Countries and people</h2><p>UNION, INTERSECT and EXCEPT lists</p></a>
+    <a class="card" href="{{ url_for('search') }}"><h2>Search books</h2><p>Title, price range and category</p></a>
+    <a class="card" href="{{ url_for('catalogue') }}"><h2>Catalogue</h2><p>Books with author, publisher and category</p></a>
+    <a class="card" href="{{ url_for('reports') }}"><h2>Reports</h2><p>Counts, averages and totals</p></a>
+    <a class="card" href="{{ url_for('loans') }}"><h2>Loans</h2><p>Open loans and unused books and members</p></a>
+    <a class="card" href="{{ url_for('most_borrowed') }}"><h2>Most borrowed</h2><p>Top books and top member</p></a>
+    <a class="card" href="{{ url_for('authors_books') }}"><h2>Authors and books</h2><p>Books per author, same-country books</p></a>
+</div>
+{% endblock %}
